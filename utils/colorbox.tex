@@ -70,3 +70,12 @@ x
 \end{verbatim}
 \end{tcolorbox}
 }
+
+% Caixa de pergunta para respostas
+\newtcolorbox[auto counter]{pergunta}{%
+  enhanced, breakable,
+  colback=gray!6, colframe=gray!60!black,
+  boxrule=0.5pt, arc=2pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+  fonttitle=\bfseries\small,
+  title={Pergunta~\thetcbcounter},
+  before skip=1.5\baselineskip, after skip=0.8\baselineskip}
